@@ -1,0 +1,18 @@
+section,hypothesis,test,result,p_value,primary,p_value_holm,significant_before_correction,significant_after_correction,type
+4.3,H4,Wilcoxon signed-rank: operator-related vs other minutes per batch,means 20.4 vs 16.1 min,0.3692239392926069,True,1.0,False,False,primary
+4.3,H3,Permutation chi-square: operator vs operator-related factor (within product),statistic = 16.0,0.5056988602279544,True,1.0,False,False,primary
+4.3,H3 (all factors),Permutation chi-square: operator vs any factor (within product),statistic = 25.8,0.6052789442111578,False,1.0,False,False,secondary / exploratory
+4.3,H5,Permutation chi-square: product vs factor,statistic = 42.9,0.5990801839632074,True,1.0,False,False,primary
+4.4,H1,Kruskal-Wallis: relative delay by operator,H = 1.85; epsilon-squared = 0.050,0.6043863676580499,True,1.0,False,False,primary
+4.4,H1 (within product),"Permutation Kruskal-Wallis, shuffled within product",H = 1.85,0.5272945410917816,False,1.0,False,False,secondary / exploratory
+4.4,H1 (CO-600 only),"Kruskal-Wallis: relative delay by operator, CO-600 batches only",H = 0.24,0.8874576434936111,False,1.0,False,False,secondary / exploratory
+4.4,H1 (adjusted),F-test: operator effect after allowing for product,F = 0.44,0.7268312950932636,False,1.0,False,False,secondary / exploratory
+4.4,H2,Kruskal-Wallis: operator-related minutes per batch by operator,H = 0.46,0.9284587849121071,True,1.0,False,False,primary
+4.5,H6a,Kruskal-Wallis: relative delay across 5 products,H = 0.68; epsilon-squared = 0.019,0.9531985083351526,True,1.0,False,False,primary
+4.5,H6b (raw minutes),Mann-Whitney: 2 L vs 600 ml on raw excess minutes,mean 55.40 vs 33.67,0.11949370793411351,False,1.0,False,False,secondary / exploratory
+4.5,H6b,Mann-Whitney: 2 L vs 600 ml on relative delay (excess / minimum),mean 0.57 vs 0.56,0.8288034689685306,True,1.0,False,False,primary
+4.5,H6c,"Mann-Whitney: Cola 2 L vs Cola 600 ml, relative delay",means 0.57 vs 0.55,0.9303386964558764,False,1.0,False,False,secondary / exploratory
+4.6,Exploratory: changeover,Mann-Whitney: first batch of a product run vs later batches,means 0.76 vs 0.52,0.13272976190118035,False,1.0,False,False,secondary / exploratory
+4.6,Exploratory: handover,Mann-Whitney: first batch of an operator stint vs others,means 0.53 vs 0.58,0.47822415173989297,False,1.0,False,False,secondary / exploratory
+4.6,Exploratory: time of day,Kruskal-Wallis: relative delay by start-time band,H = 3.77,0.28770069514316415,False,1.0,False,False,secondary / exploratory
+4.6,Exploratory: drift,Spearman: relative delay vs batch order,rho = -0.10,0.5426355989037726,False,1.0,False,False,secondary / exploratory

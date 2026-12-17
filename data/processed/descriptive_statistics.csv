@@ -1,0 +1,8 @@
+,Actual batch duration (min),Minimum batch time (min),Excess time per batch (min),Excess as a share of the minimum,Batch efficiency (%),Recorded downtime per batch (min)
+mean,101.526,65.0,36.526,0.562,67.077,36.526
+median,100.0,60.0,33.5,0.526,65.57,33.5
+minimum,60.0,60.0,0.0,0.0,44.444,0.0
+maximum,205.0,98.0,107.0,1.25,100.0,107.0
+standard deviation,29.975,13.018,23.135,0.336,14.967,23.135
+25th percentile,80.0,60.0,20.0,0.333,55.195,20.0
+75th percentile,116.5,60.0,51.5,0.812,75.0,51.5

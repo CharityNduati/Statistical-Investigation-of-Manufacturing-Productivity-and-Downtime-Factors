@@ -1,0 +1,7 @@
+indicator,how to calculate,this week,why it matters
+Production efficiency,total standard minutes / total actual minutes x 100,64.0%,The headline measure of line performance
+Downtime per batch,total recorded downtime / number of batches,36.5 min,Shows the typical size of the delay problem
+Batches with zero downtime,batches with no downtime / all batches,7.9%,Shows how often the line runs at its best
+Top-3 factor share of downtime,minutes from the three biggest factors / total downtime,58.4%,Shows whether a few causes dominate
+Operator-related share of downtime,minutes from operator-related factors / total downtime,55.9%,Shows how much downtime training and procedures could address
+Relative delay of first batch after a product change,mean (excess / minimum) for the first batch of each product run,0.76,Shows the cost of changeovers

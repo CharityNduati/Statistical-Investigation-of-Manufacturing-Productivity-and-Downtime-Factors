@@ -1,0 +1,5 @@
+group,batches,standard time (min),actual time (min),efficiency (%),95% range low,95% range high,mean excess per batch (min),mean excess as share of minimum
+Charlie,11,774,1158.0,66.84,58.54,76.65,34.91,0.47
+Dee,11,660,1030.0,64.08,57.29,72.29,33.64,0.56
+Dennis,8,518,820.0,63.17,55.05,72.84,37.75,0.59
+Mac,8,518,850.0,60.94,53.04,70.96,41.5,0.67

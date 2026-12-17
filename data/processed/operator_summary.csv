@@ -1,0 +1,5 @@
+operator,batches,average_actual_minutes,average_excess_minutes,average_excess_ratio,median_excess_ratio,total_recorded_downtime,operator_related_minutes,products_run,efficiency_percent,operator_related_share_percent
+Charlie,11,105.273,34.909,0.47,0.383,384.0,228.0,3,66.839,59.375
+Dee,11,93.636,33.636,0.561,0.5,370.0,192.0,3,64.078,51.892
+Dennis,8,102.5,37.75,0.586,0.526,302.0,164.0,3,63.171,54.305
+Mac,8,106.25,41.5,0.666,0.708,332.0,192.0,4,60.941,57.831

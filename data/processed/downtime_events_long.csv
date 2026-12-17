@@ -1,0 +1,62 @@
+batch,factor,downtime_minutes,factor_description,operator_error,is_operator_related,operator,product,flavor,size
+422111,2,60.0,Batch change,Yes,True,Mac,OR-600,Orange,600 ml
+422112,2,20.0,Batch change,Yes,True,Mac,LE-600,Lemon lime,600 ml
+422113,2,50.0,Batch change,Yes,True,Mac,LE-600,Lemon lime,600 ml
+422117,2,10.0,Batch change,Yes,True,Charlie,LE-600,Lemon lime,600 ml
+422130,2,20.0,Batch change,Yes,True,Dee,CO-600,Cola,600 ml
+422138,3,20.0,Labeling error,No,False,Dee,RB-600,Root Beer,600 ml
+422145,3,22.0,Labeling error,No,False,Charlie,CO-2L,Cola,2 L
+422114,4,25.0,Inventory shortage,No,False,Mac,LE-600,Lemon lime,600 ml
+422119,4,25.0,Inventory shortage,No,False,Dee,CO-600,Cola,600 ml
+422120,4,20.0,Inventory shortage,No,False,Dee,CO-600,Cola,600 ml
+422123,4,43.0,Inventory shortage,No,False,Dennis,CO-600,Cola,600 ml
+422131,4,20.0,Inventory shortage,No,False,Dee,CO-600,Cola,600 ml
+422135,4,30.0,Inventory shortage,No,False,Mac,DC-600,Diet Cola,600 ml
+422139,4,20.0,Inventory shortage,No,False,Dee,RB-600,Root Beer,600 ml
+422147,4,17.0,Inventory shortage,No,False,Charlie,CO-2L,Cola,2 L
+422148,4,25.0,Inventory shortage,No,False,Mac,CO-2L,Cola,2 L
+422120,5,15.0,Product spill,Yes,True,Dee,CO-600,Cola,600 ml
+422124,5,20.0,Product spill,Yes,True,Dennis,CO-600,Cola,600 ml
+422128,5,22.0,Product spill,Yes,True,Charlie,CO-600,Cola,600 ml
+422114,6,15.0,Machine adjustment,Yes,True,Mac,LE-600,Lemon lime,600 ml
+422117,6,5.0,Machine adjustment,Yes,True,Charlie,LE-600,Lemon lime,600 ml
+422118,6,14.0,Machine adjustment,Yes,True,Dee,CO-600,Cola,600 ml
+422124,6,20.0,Machine adjustment,Yes,True,Dennis,CO-600,Cola,600 ml
+422127,6,23.0,Machine adjustment,Yes,True,Charlie,CO-600,Cola,600 ml
+422139,6,15.0,Machine adjustment,Yes,True,Dee,RB-600,Root Beer,600 ml
+422140,6,50.0,Machine adjustment,Yes,True,Dee,RB-600,Root Beer,600 ml
+422142,6,30.0,Machine adjustment,Yes,True,Dennis,RB-600,Root Beer,600 ml
+422143,6,40.0,Machine adjustment,Yes,True,Dennis,RB-600,Root Beer,600 ml
+422144,6,30.0,Machine adjustment,Yes,True,Dennis,CO-2L,Cola,2 L
+422146,6,30.0,Machine adjustment,Yes,True,Charlie,CO-2L,Cola,2 L
+422147,6,60.0,Machine adjustment,Yes,True,Charlie,CO-2L,Cola,2 L
+422111,7,15.0,Machine failure,No,False,Mac,OR-600,Orange,600 ml
+422118,7,16.0,Machine failure,No,False,Dee,CO-600,Cola,600 ml
+422121,7,15.0,Machine failure,No,False,Dennis,CO-600,Cola,600 ml
+422122,7,25.0,Machine failure,No,False,Dennis,CO-600,Cola,600 ml
+422123,7,30.0,Machine failure,No,False,Dennis,CO-600,Cola,600 ml
+422128,7,30.0,Machine failure,No,False,Charlie,CO-600,Cola,600 ml
+422133,7,20.0,Machine failure,No,False,Dee,DC-600,Diet Cola,600 ml
+422134,7,30.0,Machine failure,No,False,Mac,DC-600,Diet Cola,600 ml
+422143,7,18.0,Machine failure,No,False,Dennis,RB-600,Root Beer,600 ml
+422146,7,25.0,Machine failure,No,False,Charlie,CO-2L,Cola,2 L
+422147,7,30.0,Machine failure,No,False,Charlie,CO-2L,Cola,2 L
+422112,8,20.0,Batch coding error,Yes,True,Mac,LE-600,Lemon lime,600 ml
+422126,8,44.0,Batch coding error,Yes,True,Charlie,CO-600,Cola,600 ml
+422134,8,20.0,Batch coding error,Yes,True,Mac,DC-600,Diet Cola,600 ml
+422137,8,30.0,Batch coding error,Yes,True,Dee,RB-600,Root Beer,600 ml
+422144,8,24.0,Batch coding error,Yes,True,Dennis,CO-2L,Cola,2 L
+422148,8,7.0,Batch coding error,Yes,True,Mac,CO-2L,Cola,2 L
+422120,9,17.0,Conveyor belt jam,No,False,Dee,CO-600,Cola,600 ml
+422115,10,24.0,Calibration error,Yes,True,Charlie,LE-600,Lemon lime,600 ml
+422131,10,10.0,Calibration error,Yes,True,Dee,CO-600,Cola,600 ml
+422137,10,15.0,Calibration error,Yes,True,Dee,RB-600,Root Beer,600 ml
+422118,11,10.0,Label switch,Yes,True,Dee,CO-600,Cola,600 ml
+422125,11,10.0,Label switch,Yes,True,Charlie,CO-600,Cola,600 ml
+422140,11,13.0,Label switch,Yes,True,Dee,RB-600,Root Beer,600 ml
+422118,12,20.0,Other,No,False,Dee,CO-600,Cola,600 ml
+422125,12,10.0,Other,No,False,Charlie,CO-600,Cola,600 ml
+422129,12,15.0,Other,No,False,Charlie,CO-600,Cola,600 ml
+422135,12,15.0,Other,No,False,Mac,DC-600,Diet Cola,600 ml
+422141,12,7.0,Other,No,False,Dennis,RB-600,Root Beer,600 ml
+422146,12,7.0,Other,No,False,Charlie,CO-2L,Cola,2 L

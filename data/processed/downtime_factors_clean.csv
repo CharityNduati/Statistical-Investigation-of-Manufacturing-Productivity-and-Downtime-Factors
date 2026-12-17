@@ -1,0 +1,13 @@
+factor,factor_description,operator_error,is_operator_related
+1,Emergency stop,No,False
+2,Batch change,Yes,True
+3,Labeling error,No,False
+4,Inventory shortage,No,False
+5,Product spill,Yes,True
+6,Machine adjustment,Yes,True
+7,Machine failure,No,False
+8,Batch coding error,Yes,True
+9,Conveyor belt jam,No,False
+10,Calibration error,Yes,True
+11,Label switch,Yes,True
+12,Other,No,False

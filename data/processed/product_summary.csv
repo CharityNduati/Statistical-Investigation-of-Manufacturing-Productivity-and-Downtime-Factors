@@ -1,0 +1,7 @@
+product,flavor,size,batches,minimum_batch_time,average_actual_minutes,average_excess_minutes,average_excess_ratio,total_recorded_downtime,efficiency_percent
+CO-600,Cola,600 ml,15,60,92.933,32.933,0.549,494.0,64.562
+RB-600,Root Beer,600 ml,7,60,96.857,36.857,0.614,258.0,61.947
+LE-600,Lemon lime,600 ml,6,60,88.167,28.167,0.469,169.0,68.053
+CO-2L,Cola,2 L,5,98,153.4,55.4,0.565,277.0,63.885
+DC-600,Diet Cola,600 ml,4,60,88.75,28.75,0.479,115.0,67.606
+OR-600,Orange,600 ml,1,60,135.0,75.0,1.25,75.0,44.444

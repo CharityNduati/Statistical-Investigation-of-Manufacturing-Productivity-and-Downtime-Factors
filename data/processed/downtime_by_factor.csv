@@ -1,0 +1,13 @@
+factor,factor_description,operator_error,is_operator_related,events,total_minutes,average_minutes_per_event,batches_affected,share_of_downtime_percent,cumulative_share_percent,share_of_batches_percent
+6,Machine adjustment,Yes,True,12.0,332.0,27.67,12.0,23.92,23.92,31.58
+7,Machine failure,No,False,11.0,254.0,23.09,11.0,18.3,42.22,28.95
+4,Inventory shortage,No,False,9.0,225.0,25.0,9.0,16.21,58.43,23.68
+2,Batch change,Yes,True,5.0,160.0,32.0,5.0,11.53,69.96,13.16
+8,Batch coding error,Yes,True,6.0,145.0,24.17,6.0,10.45,80.4,15.79
+12,Other,No,False,6.0,74.0,12.33,6.0,5.33,85.73,15.79
+5,Product spill,Yes,True,3.0,57.0,19.0,3.0,4.11,89.84,7.89
+10,Calibration error,Yes,True,3.0,49.0,16.33,3.0,3.53,93.37,7.89
+3,Labeling error,No,False,2.0,42.0,21.0,2.0,3.03,96.4,5.26
+11,Label switch,Yes,True,3.0,33.0,11.0,3.0,2.38,98.78,7.89
+9,Conveyor belt jam,No,False,1.0,17.0,17.0,1.0,1.22,100.0,2.63
+1,Emergency stop,No,False,0.0,0.0,0.0,0.0,0.0,100.0,0.0

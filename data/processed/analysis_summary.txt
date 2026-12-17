@@ -1,0 +1,5 @@
+Batches: 38; operators: 4; products: 6; downtime factors recorded: 11 of 12
+Overall efficiency: 64.02%  (standard 2470 min / actual 3858 min)
+Total recorded downtime: 1388 min; total excess time: 1388 min
+Operator-related downtime share: 55.9%
+Raw workbook SHA-256: 4d20d8946686fa41bf24035f0fc06cb30cb4f8590bdd8fbd20a11d13b180ab76
