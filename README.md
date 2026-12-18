@@ -1,7 +1,7 @@
 # Manufacturing Line Productivity, Downtime and Operational Efficiency
 
 **AnalystLab Africa, Experience Lab Internship Programme: Week 8 (Track 2, Data Science)**
-Author: *Your Name*
+Author: *Charity Nduati*
 
 ## Project overview
 A statistical investigation of a soda bottling line: **38 production batches, 4 operators, 6 products and 12 downtime factors** (29 August to 3 September 2024). We measure production efficiency, trace every delay to a recorded cause and test whether operators, products or bottle sizes perform differently. The analysis follows the **CRISP-DM** process and uses methods suited to a very small sample.
@@ -45,7 +45,7 @@ A statistical investigation of a soda bottling line: **38 production batches, 4 
 | 5. Evaluation | Holm correction, power analysis, sensitivity analysis, what the evidence supports |
 | 6. Deployment | Recommendations, baseline indicators, what-if arithmetic, hand-over |
 
-Every chart and test is followed by an **"In plain English"** box that explains it for non-technical readers.
+Every chart and test is followed by a box that explains it for non-technical readers.
 
 ## Key findings
 - **Efficiency is 64.0%** (2,470 standard minutes against 3,858 actual minutes; 95% bootstrap range 59.8% to 68.6%). Only 3 of 38 batches ran in their minimum time.
